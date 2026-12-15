@@ -1,0 +1,221 @@
+{
+  "name": "Nícolas Elias",
+  "headerName": "NICOLAS",
+  "username": "niickl",
+  "role": "Full Stack Developer",
+  "specialization": [
+    "Java",
+    "Spring Boot",
+    "Angular"
+  ],
+  "location": {
+    "full": "Brasília, Distrito Federal, Brazil",
+    "display": "Brasília, Brazil",
+    "confirmed": false,
+    "visible": true
+  },
+  "status": "Building software",
+  "bio": [
+    "Full Stack Developer focused on building robust web applications with Java, Spring Boot, Angular and PostgreSQL.",
+    "I develop REST APIs, implement business rules, integrate frontend and backend, manage database migrations and maintain containerized applications using Git-based workflows.",
+    "I develop on Linux with WSL 2, Ubuntu, Docker and Docker Compose. I’m interested in software architecture, backend engineering, clean code, testing, scalability and DevOps practices."
+  ],
+  "avatar": "assets/avatar.png",
+  "animationDuration": 12,
+  "featured": [
+    "Java",
+    "Spring Boot",
+    "Angular",
+    "TypeScript",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "Linux"
+  ],
+  "technologies": {
+    "Backend": [
+      "Java",
+      "Spring Boot",
+      "Spring Data JPA",
+      "Hibernate",
+      "Maven"
+    ],
+    "Frontend": [
+      "Angular",
+      "TypeScript",
+      "HTML5",
+      "SCSS"
+    ],
+    "Database": [
+      "PostgreSQL",
+      "Flyway"
+    ],
+    "Infrastructure": [
+      "Docker",
+      "Docker Compose",
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Linux",
+      "WSL 2",
+      "Ubuntu",
+      "SonarQube"
+    ]
+  },
+  "experience": [
+    {
+      "message": "feat: build Spring Boot and Angular features",
+      "date": null,
+      "status": "Current focus"
+    },
+    {
+      "message": "feat: build REST APIs with Java and Spring Data JPA",
+      "date": null,
+      "status": "Development experience"
+    },
+    {
+      "message": "db: manage PostgreSQL migrations with Flyway",
+      "date": null,
+      "status": "Development experience"
+    },
+    {
+      "message": "devops: configure Docker Compose environments",
+      "date": null,
+      "status": "Development experience"
+    },
+    {
+      "message": "chore: work with branches, merge requests and rebases",
+      "date": null,
+      "status": "Development experience"
+    },
+    {
+      "message": "devops: develop on Ubuntu through WSL 2",
+      "date": null,
+      "status": "Development experience"
+    },
+    {
+      "message": "test: explore architecture and automated testing",
+      "date": null,
+      "status": "Development experience"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Enterprise Full Stack Platform",
+      "description": "A full stack web application backed by a relational database.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "Angular",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "display": "hidden",
+      "visibility": "unconfirmed",
+      "url": null,
+      "anonymousName": "Enterprise Full Stack Platform",
+      "anonymousDescription": "A full stack web application backed by a relational database."
+    },
+    {
+      "name": "Business Workflow Platform",
+      "description": "A web application supporting business workflows.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "REST API",
+        "PostgreSQL"
+      ],
+      "display": "hidden",
+      "visibility": "unconfirmed",
+      "url": null,
+      "anonymousName": "Business Workflow Platform",
+      "anonymousDescription": "A web application supporting business workflows."
+    },
+    {
+      "name": "Website & Admin Platform",
+      "description": "A web platform with public pages and an administrative interface.",
+      "language": "Java",
+      "tags": [
+        "Angular",
+        "Spring Boot",
+        "Docker"
+      ],
+      "display": "hidden",
+      "visibility": "unconfirmed",
+      "url": null,
+      "anonymousName": "Website & Admin Platform",
+      "anonymousDescription": "A web platform with public pages and an administrative interface."
+    },
+    {
+      "name": "Personal Portfolio",
+      "description": "An animated GitHub developer profile showcasing technical skills, engineering experience and selected projects through custom SVG cards.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "SVG",
+        "GitHub Actions"
+      ],
+      "display": "full",
+      "visibility": "public",
+      "url": null
+    }
+  ],
+  "social": {
+    "GitHub": "https://github.com/niickl",
+    "LinkedIn": null,
+    "Email": null,
+    "Instagram": null
+  },
+  "visibility": {
+    "allowPrivateProjectDetails": false,
+    "showSampleData": false
+  },
+  "palette": {
+    "light": {
+      "background": "#F5F9FF",
+      "border": "#D5E3F4",
+      "text": "#10233D",
+      "muted": "#526780",
+      "accent": "#2563EB",
+      "squares": [
+        "#E2ECFA",
+        "#BFDBFE",
+        "#60A5FA",
+        "#2563EB",
+        "#1D4ED8"
+      ],
+      "portrait": [
+        "#DCEBFF",
+        "#B9DAFF",
+        "#82C5F9",
+        "#489EE9",
+        "#2563EB",
+        "#1743A7",
+        "#102957"
+      ]
+    },
+    "dark": {
+      "background": "#08111F",
+      "border": "#1D3049",
+      "text": "#EAF3FF",
+      "muted": "#94A9C4",
+      "accent": "#38BDF8",
+      "squares": [
+        "#142238",
+        "#173B65",
+        "#1D4ED8",
+        "#2563EB",
+        "#38BDF8"
+      ],
+      "portrait": [
+        "#122645",
+        "#16396D",
+        "#1956AB",
+        "#2877D8",
+        "#43A9F1",
+        "#70D0FA",
+        "#B6EEFF"
+      ]
+    }
+  }
+}

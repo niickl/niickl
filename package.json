@@ -1,0 +1,31 @@
+{
+  "name": "perfilreadme",
+  "version": "1.0.0",
+  "description": "Animated GitHub profile cards for Nícolas Elias",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "validate": "node profile/validate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niickl/niickl.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/niickl/niickl/issues"
+  },
+  "homepage": "https://github.com/niickl/niickl#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "saxes": "6.0.0",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "private": true
+}
