@@ -78,7 +78,7 @@ const icon = (name,x,y,size,color) => {
 
 let portrait;
 try {
-  portrait = await sharp(await readFile(file(c.avatar))).rotate()
+  if (c.avatarMode !== 'terminal') portrait = await sharp(await readFile(file(c.avatar))).rotate()
     .resize(40,40,{fit:'cover',position:sharp.strategy.attention}).flatten({background:'#17253b'})
     .greyscale().normalise().raw().toBuffer();
 } catch (error) {
@@ -101,7 +101,15 @@ function mosaic(t,x,y,columns,rows,step) {
     t.squares[(i*17+Math.floor(i/columns)*11)%5]),i)).join('');
 }
 add('hero',1280,420,c.name+' · '+c.role+' · '+c.specialization.join(', '),t=>{
-  const portraitArt = portrait ? Array.from({length:1600},(_,i)=>{
+  const terminal = rect(77,65,290,290,t.background,19,'stroke="'+t.border+'" stroke-width="2"') +
+    mosaic(t,98,86,11,11,23) +
+    rect(105,134,234,151,t.background,15,'stroke="'+t.accent+'" stroke-width="2"') +
+    rect(106,170,232,1,t.border,0) +
+    [126,143,160].map((x,i)=>square(x,150,8,t.squares[2+i])).join('') +
+    [[147,193],[164,210],[181,227],[164,244],[147,261],
+      [222,261],[239,261],[256,261],[273,261]].map(([x,y],i)=>
+        motion(square(x,y,14,i<5?t.accent:t.text),i)).join('');
+  const portraitArt = c.avatarMode === 'terminal' ? terminal : portrait ? Array.from({length:1600},(_,i)=>{
     const x=i%40, y=Math.floor(i/40);
     const distance=Math.hypot((x-19.5)/20,(y-19.5)/20);
     const shade=Math.min(6,Math.floor(portrait[i]*7/256));
@@ -293,7 +301,7 @@ async function render(){
     '\n\n<details>\n<summary>Activity data and profile setup</summary>\n\n'+
     'The heatmap and contribution counts cover the displayed 365 UTC dates. GitHub defines eligible commits, pull requests and issues. Contribution data is withheld when the API indicates restricted or nonpublic activity. Streaks count consecutive calendar days within that window. Missing days break a streak, and today has until midnight UTC to become active.\n\n'+
     'Repository counts, received stars and language bytes include all owned public repositories, including forks. Language percentages use the largest remainder method. Followers are the current public follower count in the local cache. Journey hashes are decorative identifiers.\n\n'+
-    'Edit the profile in `profile/config.json`. Keep private draft details out of any configuration you publish. Replace `profile/assets/avatar.png` to update the portrait. Run `npm ci`, `npm run fetch`, `npm run render` and `npm run preview`. For local refreshes use a GitHub token with public-only access in `GITHUB_TOKEN`.\n\n</details>\n');
+    'Edit the profile in `profile/config.json`. Keep private draft details out of any configuration you publish. Set `avatarMode` to `photo` and replace `profile/assets/avatar.png` to use a portrait. Run `npm ci`, `npm run fetch`, `npm run render` and `npm run preview`. For local refreshes use a GitHub token with public-only access in `GITHUB_TOKEN`.\n\n</details>\n');
   console.log('Generated '+output.size+' SVG cards and README.md.');
 }
 

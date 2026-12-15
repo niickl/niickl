@@ -33,6 +33,6 @@ The heatmap and contribution counts cover the displayed 365 UTC dates. GitHub de
 
 Repository counts, received stars and language bytes include all owned public repositories, including forks. Language percentages use the largest remainder method. Followers are the current public follower count in the local cache. Journey hashes are decorative identifiers.
 
-Edit the profile in `profile/config.json`. Keep private draft details out of any configuration you publish. Replace `profile/assets/avatar.png` to update the portrait. Run `npm ci`, `npm run fetch`, `npm run render` and `npm run preview`. For local refreshes use a GitHub token with public-only access in `GITHUB_TOKEN`.
+Edit the profile in `profile/config.json`. Keep private draft details out of any configuration you publish. Set `avatarMode` to `photo` and replace `profile/assets/avatar.png` to use a portrait. Run `npm ci`, `npm run fetch`, `npm run render` and `npm run preview`. For local refreshes use a GitHub token with public-only access in `GITHUB_TOKEN`.
 
 </details>
